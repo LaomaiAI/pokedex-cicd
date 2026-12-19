@@ -17,3 +17,12 @@ Start by running `npm install` inside the project folder
 deploy retry
 org token retry
 v3 token retry
+
+## Deployment
+
+Deployed application: https://laomaiai-pokedex.fly.dev
+
+Health check: https://laomaiai-pokedex.fly.dev/health
+
+Course repository: https://github.com/LaomaiAI/full-stack-open
+
